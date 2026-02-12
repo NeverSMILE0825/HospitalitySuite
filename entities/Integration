@@ -1,0 +1,57 @@
+{
+  "name": "Integration",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "payment",
+        "channel",
+        "communication",
+        "accounting",
+        "mapping",
+        "review",
+        "pms",
+        "crm"
+      ],
+      "default": "payment"
+    },
+    "provider": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "connected",
+        "disconnected",
+        "error",
+        "pending"
+      ],
+      "default": "disconnected"
+    },
+    "api_key": {
+      "type": "string"
+    },
+    "config": {
+      "type": "object"
+    },
+    "last_sync": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "description": {
+      "type": "string"
+    },
+    "icon": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "name",
+    "type",
+    "provider"
+  ]
+}

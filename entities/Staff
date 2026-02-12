@@ -1,0 +1,79 @@
+{
+  "name": "Staff",
+  "type": "object",
+  "properties": {
+    "first_name": {
+      "type": "string"
+    },
+    "last_name": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "role": {
+      "type": "string",
+      "enum": [
+        "manager",
+        "receptionist",
+        "concierge",
+        "housekeeper",
+        "maintenance",
+        "chef",
+        "waiter",
+        "security"
+      ],
+      "default": "receptionist"
+    },
+    "department": {
+      "type": "string",
+      "enum": [
+        "front_desk",
+        "housekeeping",
+        "maintenance",
+        "food_beverage",
+        "management",
+        "security"
+      ],
+      "default": "front_desk"
+    },
+    "property_id": {
+      "type": "string"
+    },
+    "hire_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "hourly_rate": {
+      "type": "number"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "on_leave",
+        "terminated"
+      ],
+      "default": "active"
+    },
+    "avatar_url": {
+      "type": "string"
+    },
+    "schedule": {
+      "type": "object",
+      "description": "Weekly schedule"
+    },
+    "performance_rating": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "first_name",
+    "last_name",
+    "email",
+    "role"
+  ]
+}

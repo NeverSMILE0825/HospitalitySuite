@@ -1,0 +1,107 @@
+{
+  "name": "Booking",
+  "type": "object",
+  "properties": {
+    "booking_number": {
+      "type": "string"
+    },
+    "guest_id": {
+      "type": "string"
+    },
+    "guest_name": {
+      "type": "string"
+    },
+    "guest_email": {
+      "type": "string"
+    },
+    "property_id": {
+      "type": "string"
+    },
+    "room_id": {
+      "type": "string"
+    },
+    "room_number": {
+      "type": "string"
+    },
+    "room_type": {
+      "type": "string"
+    },
+    "check_in_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "check_out_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "num_guests": {
+      "type": "number",
+      "default": 1
+    },
+    "num_nights": {
+      "type": "number"
+    },
+    "rate_per_night": {
+      "type": "number"
+    },
+    "subtotal": {
+      "type": "number"
+    },
+    "taxes": {
+      "type": "number"
+    },
+    "total_amount": {
+      "type": "number"
+    },
+    "amount_paid": {
+      "type": "number",
+      "default": 0
+    },
+    "payment_status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "partial",
+        "paid",
+        "refunded"
+      ],
+      "default": "pending"
+    },
+    "booking_status": {
+      "type": "string",
+      "enum": [
+        "confirmed",
+        "checked_in",
+        "checked_out",
+        "cancelled",
+        "no_show"
+      ],
+      "default": "confirmed"
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "direct",
+        "booking_com",
+        "airbnb",
+        "expedia",
+        "phone",
+        "walk_in"
+      ],
+      "default": "direct"
+    },
+    "special_requests": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "guest_id",
+    "property_id",
+    "room_id",
+    "check_in_date",
+    "check_out_date"
+  ]
+}

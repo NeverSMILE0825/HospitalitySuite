@@ -1,0 +1,64 @@
+{
+  "name": "Room",
+  "type": "object",
+  "properties": {
+    "property_id": {
+      "type": "string",
+      "description": "Reference to property"
+    },
+    "room_number": {
+      "type": "string"
+    },
+    "room_type": {
+      "type": "string",
+      "enum": [
+        "standard",
+        "deluxe",
+        "suite",
+        "penthouse",
+        "villa"
+      ],
+      "default": "standard"
+    },
+    "floor": {
+      "type": "number"
+    },
+    "capacity": {
+      "type": "number",
+      "default": 2
+    },
+    "base_rate": {
+      "type": "number",
+      "description": "Base rate per night"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "available",
+        "occupied",
+        "cleaning",
+        "maintenance",
+        "blocked"
+      ],
+      "default": "available"
+    },
+    "amenities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "description": {
+      "type": "string"
+    },
+    "image_url": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "property_id",
+    "room_number",
+    "room_type",
+    "base_rate"
+  ]
+}
